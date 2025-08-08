@@ -1,0 +1,39 @@
+.content1 {
+    display: flex;
+    margin-left: 800px;
+    gap: 300px;
+}
+.navbar {
+  background-color: #555; 
+  overflow: hidden;
+  display: flex;
+  margin-top: 50px;
+}
+
+.navbar a {
+  flex: 1;
+  color: white;
+  text-align: center;
+  padding: 14px 0;
+  text-decoration: none;
+  font-size: 16px;
+  background-color: #555;
+  transition: background-color 0.3s;
+  font-size: 45px;
+}
+
+.navbar a:hover {
+  background-color: #008B8B;
+}
+.a {
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    gap: 250px;
+}
+.b {
+     display: flex;
+    justify-content: center;
+    margin-top: -600px;
+    gap: 250px;
+}
